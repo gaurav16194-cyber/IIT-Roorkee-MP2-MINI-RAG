@@ -1,0 +1,43 @@
+﻿
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 2/5
+      Latency: 4112ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 4/6
+      Latency: 3071ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_blue_carbuncle_discovery
+      Q: Who discovered the Blue Carbuncle inside the Christmas goose, and from whom was the gemstone originally stolen?
+      Cited: 03_blue_carbuncle.txt
+      Expected: 03_blue_carbuncle.txt
+      Facts matched: 4/5
+      Latency: 2397ms
+
+  ✓ q4_engineers_thumb_press
+      Q: What cover story did Colonel Lysander Stark give Victor Hatherley for needing a hydraulic press repaired, and what illegal operation was the press actually used for?
+      Cited: 04_engineers_thumb.txt
+      Expected: 04_engineers_thumb.txt
+      Facts matched: 2/4
+      Latency: 3009ms
+
+  ✓ q5_scandal_in_bohemia_escape
+      Q: How did Irene Adler recognize Sherlock Holmes during his investigation, and how did she escape with the photograph before Holmes and the King returned to Briony Lodge?
+      Cited: 05_scandal_in_bohemia.txt
+      Expected: 05_scandal_in_bohemia.txt
+      Facts matched: 2/6
+      Latency: 3232ms
+
+  Source-match: 3/3
